@@ -11,10 +11,19 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="blog.css">
 </head>
 
 <body>
     <div class="grain-overlay"></div>
+
+    <nav class="site-nav" aria-label="Primary">
+        <a class="nav-logo" href="index.html">Codarivu</a>
+        <ul class="nav-links">
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="blogs/" class="active">Blogs</a></li>
+        </ul>
+    </nav>
 
     <div class="floating-shapes">
         <div class="shape shape-1"></div>
@@ -51,16 +60,25 @@
             </div>
 
             <div class="cta-container">
-                <button class="cta-button" id="exploreBtn">
-                    <span>Explore Now</span>
-                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                </button>
+                <div class="cta-row">
+                    <button class="cta-button" id="exploreBtn">
+                        <span>Explore Now</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <a href="blogs/" class="cta-button-outline">
+                        <span>Read Blog</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
             </div>
 
-            <div class="tools-section">
+            <div class="tools-section" id="tools">
                 <h2 class="tools-title">Featured Tools</h2>
                 <div class="tools-grid">
                     <a href="https://json-powerhouse.codarivu.com" target="_blank" rel="noopener noreferrer"
