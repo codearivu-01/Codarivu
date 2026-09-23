@@ -119,7 +119,7 @@ Add to `blogs/index.html` — new featured card (move previous featured down or 
 - [ ] Static server: page loads at `/blogs/<slug>/`
 - [ ] Nav + footer links correct (depth 2)
 - [ ] 3–7 Q&A blocks, answers lead with the answer
-- [ ] ≤1 scene per 2 Q's; icons only on major headers
+- [ ] ≤1 scene per 2 Q's; q-icon every Q, mini-icon only major headers
 - [ ] 3–5 takeaways
 - [ ] Mobile 375px: SVGs scale, chips wrap, no horizontal scroll
 - [ ] Index card added; meta description matches excerpt
