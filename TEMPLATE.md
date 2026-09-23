@@ -56,7 +56,7 @@ Relative paths (depth 2 — copy exactly):
 **Question phrasing rules**
 - Real question a reader would type or think
 - Specific, not vague ("How do agents actually work?" not "Overview")
-- 5–7 Q's max per post
+- 3–7 Q&A blocks per post
 
 **Answer rules**
 - First sentence = the answer (skimmable)
@@ -67,7 +67,7 @@ Relative paths (depth 2 — copy exactly):
 
 ## 5. Illustrations (mixed style)
 
-**Rule:** max **one scene diagram per ~2 Q&A sections**. Small icon only on major section titles (`.section-icon-title .mini-icon`).
+**Rule:** max **one scene diagram per ~2 Q&A sections**. Every question gets `.q-icon` (built into the Q&A sample above). `.section-icon-title .mini-icon` only for optional major section headers — not on questions.
 
 - Hero scene: `.hero-illustration` — concepts, loops, flows
 - Mid-post scene: `.scene-figure` + `<figcaption>`
@@ -98,7 +98,7 @@ Post end: `.post-close` link → `../` (blog index).
 Add to `blogs/index.html` — new featured card (move previous featured down or leave as list grows):
 
 ```html
-<a href="../<slug>/" class="blog-card featured">
+<a href="<slug>/" class="blog-card featured">
   <div class="card-body">
     <span class="category-pill">Category</span>
     <span class="card-meta">Date · N min read</span>
