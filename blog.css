@@ -333,10 +333,6 @@
     letter-spacing: -0.02em;
 }
 
-.post-hero .category-pill {
-    align-self: center;
-}
-
 .post-meta {
     font-size: 0.9rem;
     color: var(--text-secondary);
@@ -440,7 +436,6 @@
     margin-bottom: 0;
 }
 
-.qa-answer strong,
 .qa-answer strong {
     color: var(--text-primary);
     font-weight: 600;
@@ -680,7 +675,7 @@
         padding-left: 0;
     }
 
-    .page-blog main,
+    .blog-page main,
     .post-page main {
         padding: 2rem 1.25rem 3rem;
     }
