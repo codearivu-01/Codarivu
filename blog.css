@@ -1,5 +1,9 @@
 /* Codarivu blog + shared nav — depends on index.css :root tokens */
 
+html {
+    scroll-padding-top: 70px;
+}
+
 /* ========== Sticky Nav ========== */
 .site-nav {
     position: sticky;
@@ -675,6 +679,11 @@
         padding-left: 0;
     }
 
+    .cta-button-outline {
+        padding: 0.875rem 2rem;
+        font-size: 1rem;
+    }
+
     .blog-page main,
     .post-page main {
         padding: 2rem 1.25rem 3rem;
@@ -682,11 +691,6 @@
 }
 
 @media (max-width: 480px) {
-    .cta-button-outline {
-        padding: 0.875rem 1.75rem;
-        font-size: 1rem;
-    }
-
     .nav-links a {
         font-size: 0.875rem;
     }
