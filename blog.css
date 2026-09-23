@@ -375,6 +375,8 @@ html {
     margin-bottom: 2.5rem;
 }
 
+.post-content .post-intro strong { color: var(--text-primary); font-weight: 600; }
+
 /* Scene figure between sections */
 .scene-figure {
     margin: 2.5rem 0;
