@@ -70,7 +70,12 @@ export default function HomePage() {
               >
                 <div className="tool-card-glow" />
                 <div className="tool-icon">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
                     <path
                       d="M13 2L3 14H12L11 22L21 10H12L13 2Z"
                       stroke="currentColor"
@@ -85,7 +90,12 @@ export default function HomePage() {
                   Convert, validate &amp; transform JSON with powerful tools and generators
                 </p>
                 <div className="tool-link-arrow">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
                     <path
                       d="M7 17L17 7M17 7H7M17 7V17"
                       stroke="currentColor"
@@ -105,7 +115,12 @@ export default function HomePage() {
               >
                 <div className="tool-card-glow" />
                 <div className="tool-icon">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
                     <path
                       d="M16 3L8 3C6.89543 3 6 3.89543 6 5V19C6 20.1046 6.89543 21 8 21H16C17.1046 21 18 20.1046 18 19V5C18 3.89543 17.1046 3 16 3Z"
                       stroke="currentColor"
@@ -127,7 +142,12 @@ export default function HomePage() {
                   Boost your productivity with intelligent code tools right in your editor
                 </p>
                 <div className="tool-link-arrow">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
                     <path
                       d="M7 17L17 7M17 7H7M17 7V17"
                       stroke="currentColor"

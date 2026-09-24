@@ -2,7 +2,9 @@
 
 export default function ExploreButton() {
   function onClick() {
-    document.getElementById("tools")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("tools")?.scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
   }
 
   return (
