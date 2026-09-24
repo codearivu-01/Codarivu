@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   },
   description:
     "Explore the cutting edge of AI, technology, and digital innovation. Dive into curated articles, insights, and resources that decode complex concepts.",
+  openGraph: {
+    type: "website",
+    siteName: "Codarivu",
+  },
 };
 
 export default function RootLayout({

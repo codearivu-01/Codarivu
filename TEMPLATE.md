@@ -54,6 +54,7 @@ Rules: 3–7 QA blocks; answers lead with the answer; `<ol>` for procedures; cap
 - Hero scene lives in `app/blogs/[slug]/page.tsx` hero (shared) or per-post later
 - Inline SVG only; colors `#667eea` `#764ba2` `#f093fb` `#f5576c`
 - `strokeWidth` / `textAnchor` (JSX attrs), not HTML `stroke-width`
+- `.section-icon-title` CSS reserved/unused for now
 
 ## 6. Takeaways
 
