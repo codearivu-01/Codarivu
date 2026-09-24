@@ -1049,7 +1049,8 @@ html {
     margin-bottom: 0.5rem;
 }
 
-.callout p {
+.callout p,
+.callout-body {
     margin: 0;
     font-size: 1rem;
     line-height: 1.7;

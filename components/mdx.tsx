@@ -16,7 +16,7 @@ export function Callout({ label, children }: { label: string; children: ReactNod
   return (
     <div className="callout">
       <span className="callout-label">{label}</span>
-      <p>{children}</p>
+      <div className="callout-body">{children}</div>
     </div>
   );
 }

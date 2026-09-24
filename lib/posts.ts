@@ -40,7 +40,10 @@ export function getAllPostMeta(): PostMeta[] {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
+const SLUG_RE = /^[a-z0-9-]+$/;
+
 export function getPostMeta(slug: string): PostMeta | null {
+  if (!SLUG_RE.test(slug)) return null;
   const file = path.join(postsDir, `${slug}.mdx`);
   if (!fs.existsSync(file)) return null;
   return parseFile(`${slug}.mdx`);
