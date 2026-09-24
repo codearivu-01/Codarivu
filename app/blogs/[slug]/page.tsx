@@ -28,9 +28,35 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPostMeta(slug);
   if (!post) return { title: "Post not found" };
+  const url = `/blogs/${slug}/`;
   return {
     title: post.title,
     description: post.description,
+    alternates: {
+      canonical: url,
+    },
+    openGraph: {
+      type: "article",
+      siteName: "Codarivu",
+      title: post.title,
+      description: post.description,
+      url,
+      publishedTime: post.date,
+      images: [
+        {
+          url: "/og.png",
+          width: 1200,
+          height: 630,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.description,
+      images: ["/og.png"],
+    },
   };
 }
 

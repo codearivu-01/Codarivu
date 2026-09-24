@@ -7,6 +7,32 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Articles from Codarivu on AI agents, tools, and building beyond 0s and 1s.",
+  alternates: {
+    canonical: "/blogs/",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "Codarivu",
+    title: "Blog | Codarivu",
+    description:
+      "Articles from Codarivu on AI agents, tools, and building beyond 0s and 1s.",
+    url: "/blogs/",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Codarivu Blog",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog | Codarivu",
+    description:
+      "Articles from Codarivu on AI agents, tools, and building beyond 0s and 1s.",
+    images: ["/og.png"],
+  },
 };
 
 const GHOST_HINTS = [

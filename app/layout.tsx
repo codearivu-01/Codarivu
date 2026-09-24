@@ -12,15 +12,38 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://codarivu.com"),
   title: {
     default: "Codarivu — Beyond 0s and 1s",
     template: "%s | Codarivu",
   },
   description:
     "Explore the cutting edge of AI, technology, and digital innovation. Dive into curated articles, insights, and resources that decode complex concepts.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     siteName: "Codarivu",
+    title: "Codarivu — Beyond 0s and 1s",
+    description:
+      "Explore the cutting edge of AI, technology, and digital innovation. Dive into curated articles, insights, and resources that decode complex concepts.",
+    url: "/",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Codarivu — Beyond 0s and 1s",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Codarivu — Beyond 0s and 1s",
+    description:
+      "Explore the cutting edge of AI, technology, and digital innovation. Dive into curated articles, insights, and resources that decode complex concepts.",
+    images: ["/og.png"],
   },
 };
 
