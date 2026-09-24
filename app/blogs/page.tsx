@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 const GHOST_HINTS = [
   "Next deep-dive on AI tooling",
   "Notes from the build",
+  "More soon",
 ];
 
 export default function BlogsPage() {
@@ -42,9 +43,6 @@ export default function BlogsPage() {
           {Array.from({ length: ghostCount }).map((_, i) => (
             <GhostCard key={i} hint={GHOST_HINTS[i % GHOST_HINTS.length]} />
           ))}
-          {posts.length === 0 ? (
-            <GhostCard hint={GHOST_HINTS[0]} />
-          ) : null}
         </section>
       </main>
 

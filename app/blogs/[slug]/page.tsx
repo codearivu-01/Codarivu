@@ -8,6 +8,12 @@ const REGISTRY: Record<string, React.ComponentType> = {
   "ai-agents": AiAgents.default,
 };
 
+for (const s of getPostSlugs()) {
+  if (!(s in REGISTRY)) {
+    throw new Error(`Missing REGISTRY entry for post "${s}"`);
+  }
+}
+
 type Params = { slug: string };
 
 export function generateStaticParams(): Params[] {

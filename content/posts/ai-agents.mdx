@@ -9,22 +9,14 @@ slug: "ai-agents"
 excerpt: "From chatbots that answer to agents that plan, act, and iterate — a plain-language tour of the loop behind modern AI agents, what they can do today, how to build one, and where they still fail."
 ---
 
-<p className="post-intro">
-  AI agents are everywhere in 2026 — writing code, triaging inboxes, booking
-  travel, running research. Unlike a chatbot that only answers, an agent{" "}
-  <strong>decides, acts, and checks its own work</strong>.
-  This post breaks the idea into plain questions: what an agent is, the loop
-  that powers it, what it can do today, how you build one, and where it still
-  fails.
-</p>
+<p className="post-intro">AI agents are everywhere in 2026 — writing code, triaging inboxes, booking travel, running research. Unlike a chatbot that only answers, an agent <strong>decides, acts, and checks its own work</strong>. This post breaks the idea into plain questions: what an agent is, the loop that powers it, what it can do today, how you build one, and where it still fails.</p>
 
 <QA q="What is an AI agent?">
-  <p>
-    An AI agent is a system that uses a model to pursue a goal through{" "}
-    <strong>multiple steps</strong> — not just one reply. It decides what to
-    do next, uses tools when needed, reads the outcome, and continues until
-    the goal is met or it asks for help.
-  </p>
+  An AI agent is a system that uses a model to pursue a goal through{" "}
+  <strong>multiple steps</strong> — not just one reply. It decides what to
+  do next, uses tools when needed, reads the outcome, and continues until
+  the goal is met or it asks for help.
+
   <Callout label="Chatbot vs agent">
     A chatbot answers a prompt. An agent takes a task (&quot;fix this failing
     test&quot;), plans, edits files, runs the tests, and iterates until green.
@@ -32,13 +24,11 @@ excerpt: "From chatbots that answer to agents that plan, act, and iterate — a 
 </QA>
 
 <QA q="How do agents actually work?">
-  <p>
-    Three pieces cooperate: an <strong>LLM brain</strong> that reasons and
-    chooses actions, <strong>tools</strong> (browser, shell, APIs, files) that
-    touch the real world, and <strong>memory</strong> that carries context
-    across steps. The runtime runs a loop — plan, act, observe — feeding
-    each observation back to the model until the goal is done.
-  </p>
+  Three pieces cooperate: an <strong>LLM brain</strong> that reasons and
+  chooses actions, <strong>tools</strong> (browser, shell, APIs, files) that
+  touch the real world, and <strong>memory</strong> that carries context
+  across steps. The runtime runs a loop — plan, act, observe — feeding
+  each observation back to the model until the goal is done.
 </QA>
 
 <figure className="scene-figure">
@@ -89,12 +79,10 @@ excerpt: "From chatbots that answer to agents that plan, act, and iterate — a 
       Automation
     </span>
   </div>
-  <p>
-    <strong>Coding:</strong> open a failing test, edit code, rerun, repeat.{" "}
-    <strong>Research:</strong> search, read sources, synthesize a brief with links.{" "}
-    <strong>Automation:</strong> classify tickets, draft replies, update systems
-    — with human approval gates.
-  </p>
+  <strong>Coding:</strong> open a failing test, edit code, rerun, repeat.{" "}
+  <strong>Research:</strong> search, read sources, synthesize a brief with links.{" "}
+  <strong>Automation:</strong> classify tickets, draft replies, update systems
+  — with human approval gates.
 </QA>
 
 <QA q="How do you build one?">
@@ -109,13 +97,11 @@ excerpt: "From chatbots that answer to agents that plan, act, and iterate — a 
 </QA>
 
 <QA q="What are the limits and risks?">
-  <p>
-    Agents can <strong>hallucinate</strong> tool inputs, loop on a wrong plan,
-    or burn <strong>cost and time</strong> on open-ended tasks. Unsupervised
-    write access is a safety problem: prefer scoped permissions, dry runs, and
-    human gates on irreversible actions. Treat agent output like a junior
-    teammate&apos;s draft — review before it ships.
-  </p>
+  Agents can <strong>hallucinate</strong> tool inputs, loop on a wrong plan,
+  or burn <strong>cost and time</strong> on open-ended tasks. Unsupervised
+  write access is a safety problem: prefer scoped permissions, dry runs, and
+  human gates on irreversible actions. Treat agent output like a junior
+  teammate&apos;s draft — review before it ships.
 </QA>
 
 <Takeaways
