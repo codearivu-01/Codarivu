@@ -14,8 +14,8 @@ Slug: lowercase-hyphen. URL: `/blogs/<slug>/` (auto via `generateStaticParams`).
 Add to registry in `app/blogs/[slug]/page.tsx`:
 
 ```tsx
-import NewPost from "@/content/posts/<slug>.mdx";
-// REGISTRY["<slug>"] = NewPost.default  (or named export per @next/mdx output)
+import * as NewPost from "@/content/posts/<slug>.mdx";
+// REGISTRY["<slug>"] = NewPost.default
 ```
 
 ## 2. Frontmatter
@@ -28,7 +28,7 @@ category: "AI Agents"
 date: "YYYY-MM-DD"
 displayDate: "Mon D, YYYY"
 readTime: "N min read"    # honest ~200 wpm
-slug: "<slug>"            # matches filename
+slug: "<slug>"            # optional; ignored — filename wins (lib/posts.ts)
 excerpt: "2–3 sentences for index card"
 ---
 ```
